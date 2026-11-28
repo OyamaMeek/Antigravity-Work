@@ -70,3 +70,22 @@
 - **Git 提交**：`d167321 docs: record docker buildx troubleshooting and archive conversation`
 
 ---
+
+## [2026-11-28 21:59] 安装 frontend-design skill
+
+- **需求/问题描述**：
+  > 安装https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
+
+- **实际实现的功能与改动**：
+  - 获取并安装 skill：从 `anthropics/skills` 仓库 `main` 分支拉取 `skills/frontend-design` 目录中的 `SKILL.md` 与 `LICENSE.txt`，安装至全局自动发现目录 `/Users/oyamahappa/.agents/skills/frontend-design/`。
+  - 完整性校验：通过 `ls -la` 与 `git hash-object` 核对安装后的文件大小与 Git blob SHA（`SKILL.md` 9390 字节 / `a5333457c414d20d625f307df945842c0952ecc3`，`LICENSE.txt` 10174 字节 / `f433b1a53f5b830a205fd2df78e2b34974656c7b`），确认与 GitHub API 返回值一致；检查 `SKILL.md` frontmatter 包含必需的 `name` 与 `description` 字段。
+
+- **涉及文件**：
+  - `/Users/oyamahappa/.agents/skills/frontend-design/SKILL.md` (+71 / -0，工作区外全局目录，不纳入本仓库)
+  - `/Users/oyamahappa/.agents/skills/frontend-design/LICENSE.txt` (+177 / -0，工作区外全局目录，不纳入本仓库)
+  - `docs/CHANGELOG.md` (+19 / -0)
+  - `context/2026/11/28/21-59-09/对话.md` (+16 / -0)
+
+- **Git 提交**：待提交
+
+---
