@@ -141,3 +141,21 @@
 - **Git 提交**：`5bcb5ae docs: record nginx symlink troubleshooting and archive conversation`
 
 ---
+
+## [2026-11-29 23:21] 排查 Nginx 站点配置语法与 URL 前缀报错
+
+- **需求/问题描述**：
+  > 附终端截图：重命名配置文件后执行 `sudo nginx -t` 报错 `server name "http://artex.happanetwork.com/" has suspicious symbols`、`server name "/var/log/nginx/http://artex.happanetwork.com/.access.log" has suspicious symbols` 以及 `invalid URL prefix in /etc/nginx/sites-enabled/artex.happanetwork.com.conf:9`。
+
+- **实际实现的功能与改动**：
+  - 定位报错原因：指出 `server_name` 与日志路径中误带 `http://` 和尾部 `/`、`server_name` 行尾缺少分号 `;` 导致下一行路径被拼接解析，以及 `proxy_pass` 缺少或写错 `http://` 协议前缀。
+  - 提供修复命令：给出使用单引号 heredoc 覆盖写入 `/root/Happa/www/artex.happanetwork.com.conf` 完整配置并执行 `sudo nginx -t && sudo systemctl reload nginx` 的命令。
+  - 验证范围说明：本机未连接用户目标服务器，未在远程主机执行上述命令。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/11/29/23-21-21/对话.md` (+245 / -0)
+
+- **Git 提交**：待提交
+
+---
