@@ -159,3 +159,21 @@
 - **Git 提交**：`98eedf2 docs: record nginx config syntax troubleshooting and archive conversation`
 
 ---
+
+## [2026-11-29 23:36] 说明 ARTEX 初始化令牌查看方法
+
+- **需求/问题描述**：
+  > 我当时没看到怎么办（附浏览器截图：访问 `artex.happanetwork.com/setup/` 进入 ARTEX 初始化密码页面，需要输入启动日志中的初始化令牌）。
+
+- **实际实现的功能与改动**：
+  - 核实 ARTEX 首次运行保护机制：确认初始化令牌输出格式包含 `[auth]` 与 `Setup token`。
+  - 提供排查与获取命令：给出在 `/root/ARTEX` 下使用 `docker compose logs` 筛选令牌、查看前 100 行完整日志、未初始化前重启服务重新获取令牌的命令，并补充单独 Docker 容器和 systemd 服务的日志查询方式。
+  - 验证范围说明：本机未连接用户目标服务器，未在远程主机实际执行日志查询命令。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/11/29/23-36-39/对话.md` (+281 / -0)
+
+- **Git 提交**：待提交
+
+---
