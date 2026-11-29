@@ -123,3 +123,21 @@
 - **Git 提交**：`a512bbb docs: record nginx new site setup guide and archive conversation`
 
 ---
+
+## [2026-11-29 23:15] 排查 Nginx 软链接配置报 No such file or directory 错误
+
+- **需求/问题描述**：
+  > 附终端截图：在 `/root/Happa/www` 创建 `artex.happanetwork.com..conf` 后建立指向 `artex.happanetwork.com.conf` 的软链接，执行 `sudo nginx -t` 报错 `open() "/etc/nginx/sites-enabled/artex.happanetwork.com.conf" failed (2: No such file or directory)`。
+
+- **实际实现的功能与改动**：
+  - 定位报错原因：配置文件名多输入了一个点（`artex.happanetwork.com..conf`），与软链接目标路径（`artex.happanetwork.com.conf`）不一致，造成悬空软链接。
+  - 提供修复命令：给出原地重命名文件以使现有软链接生效的命令，以及迁移至 `/etc/nginx/sites-available/` 并重建软链接的标准做法。
+  - 验证范围说明：本机未连接用户目标服务器，未在远程主机执行上述命令。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/11/29/23-15-55/对话.md` (+209 / -0)
+
+- **Git 提交**：待提交
+
+---
