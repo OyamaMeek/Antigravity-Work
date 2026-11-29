@@ -192,6 +192,6 @@
   - `docs/CHANGELOG.md` (+18 / -0)
   - `context/2026/11/29/23-47-39/对话.md` (+312 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`70b3d13 docs: record ARTEX restart token log troubleshooting and archive conversation`
 
 ---
