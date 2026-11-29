@@ -156,6 +156,6 @@
   - `docs/CHANGELOG.md` (+18 / -0)
   - `context/2026/11/29/23-21-21/对话.md` (+245 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`98eedf2 docs: record nginx config syntax troubleshooting and archive conversation`
 
 ---
