@@ -120,6 +120,6 @@
   - `docs/CHANGELOG.md` (+17 / -0)
   - `context/2026/11/29/10-35-25/对话.md` (+179 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`a512bbb docs: record nginx new site setup guide and archive conversation`
 
 ---
