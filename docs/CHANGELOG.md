@@ -106,3 +106,20 @@
 - **Git 提交**：`a6d478e docs: record nginx reverse proxy 8787 guide and archive conversation`
 
 ---
+
+## [2026-11-29 10:35] 提供 Nginx 新增站点配置指南
+
+- **需求/问题描述**：
+  > nginx怎么设置新站点
+
+- **实际实现的功能与改动**：
+  - 提供 Nginx 新增独立站点的完整步骤：确认配置目录结构（`sites-available`/`sites-enabled` 与 `conf.d`）、编写静态站点及反向代理后端服务配置模板、创建软链接启用、语法检查与重载命令、域名 A 记录与端口放行说明，以及使用 `certbot --nginx` 配置 HTTPS 的方法。
+  - 验证范围说明：本机未修改或加载目标服务器 Nginx 配置，未在目标环境执行 `nginx -t` 验证。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+17 / -0)
+  - `context/2026/11/29/10-35-25/对话.md` (+179 / -0)
+
+- **Git 提交**：待提交
+
+---
