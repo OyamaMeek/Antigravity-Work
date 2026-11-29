@@ -103,6 +103,6 @@
   - `docs/CHANGELOG.md` (+17 / -0)
   - `context/2026/11/29/10-25-18/对话.md` (+77 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`a6d478e docs: record nginx reverse proxy 8787 guide and archive conversation`
 
 ---
