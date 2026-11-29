@@ -177,3 +177,21 @@
 - **Git 提交**：`755b5a6 docs: record ARTEX setup token retrieval guide and archive conversation`
 
 ---
+
+## [2026-11-29 23:47] 排查 ARTEX 重启后初始化令牌日志延迟问题
+
+- **需求/问题描述**：
+  > 依次发送 `docker compose logs | head -n 100` 报 `no configuration file provided: not found`，随后切换到 `/root/ARTEX` 执行 `docker compose restart` 与 `docker compose logs --tail 50`，并贴出终端完整日志。
+
+- **实际实现的功能与改动**：
+  - 分析日志时间线：指出 `2026/11/28 13:08:21` 输出的 `Setup token` 为重启前旧令牌，`2026/11/29 15:46:22` 容器刚停止重启，紧随其后的 `docker compose logs --tail 50` 尚未捕获重启后的新启动日志。
+  - 提供查询命令：给出 `docker compose logs artex | grep "Setup token" | tail -n 1` 获取最新令牌，并补充 `docker compose ps` 与 `docker compose logs artex --tail 30` 检查容器重启后状态。
+  - 验证范围说明：本机未连接用户目标服务器，未在远程主机实际执行日志查询命令。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/11/29/23-47-39/对话.md` (+312 / -0)
+
+- **Git 提交**：待提交
+
+---
