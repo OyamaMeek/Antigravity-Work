@@ -138,6 +138,6 @@
   - `docs/CHANGELOG.md` (+18 / -0)
   - `context/2026/11/29/23-15-55/对话.md` (+209 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`5bcb5ae docs: record nginx symlink troubleshooting and archive conversation`
 
 ---
