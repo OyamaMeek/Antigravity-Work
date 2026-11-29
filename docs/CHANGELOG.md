@@ -89,3 +89,20 @@
 - **Git 提交**：`9fc62a4 docs: record frontend-design skill installation and archive conversation`
 
 ---
+
+## [2026-11-29 10:25] 提供 Nginx 反向代理 8787 端口配置指南
+
+- **需求/问题描述**：
+  > nginx设置反代8787端口
+
+- **实际实现的功能与改动**：
+  - 提供 Nginx 反向代理本机 `8787` 端口的完整 HTTP 配置模板（包含标准转发请求头、超时与请求体大小设置），以及 WebSocket、子路径代理、HTTPS 证书配置片段、配置校验重载命令和端口/Docker/宝塔面板排查项。
+  - 验证范围说明：本机未修改或加载目标服务器 Nginx 配置，未在目标环境执行 `nginx -t` 验证。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+17 / -0)
+  - `context/2026/11/29/10-25-18/对话.md` (+77 / -0)
+
+- **Git 提交**：待提交
+
+---
