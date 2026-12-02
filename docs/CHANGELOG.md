@@ -210,6 +210,6 @@
   - `docs/CHANGELOG.md` (+18 / -0)
   - `context/2026/12/02/21-30-55/对话.md` (+67 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`d2b8415 docs: record MCP wildcard permission config and archive conversation`
 
 ---
