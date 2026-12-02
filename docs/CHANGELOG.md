@@ -195,3 +195,21 @@
 - **Git 提交**：`70b3d13 docs: record ARTEX restart token log troubleshooting and archive conversation`
 
 ---
+
+## [2026-12-02 21:30] 配置 Antigravity MCP 工具通配符放行规则
+
+- **需求/问题描述**：
+  > 每次都弹这个好麻烦（附截图：Antigravity 反复弹出 `agy-fast_fast/batch_search` 的 MCP 工具确认框；随后提供 `Settings -> General -> MCP Tools` 配置截图并验证通配符规则）
+
+- **实际实现的功能与改动**：
+  - 说明弹窗原因与放行方式：解释默认询问机制及永久放行单工具、服务级通配符放行和禁用插件三种处理方式。
+  - 纠正 Desktop UI 规则格式：实测调用 `agy-fast_fast/batch_search` 耗时 2 分 16 秒确认 `mcp(agy-fast_fast/*)` 未命中，指出在 **Settings → General → MCP Tools** 专属分类页中直接填写 `agy-fast_fast/*` 与 `codex-orchestrator_bridge/*`。
+  - 实测验证：用户修正规则后，直接调用未单独放行过的 `agy-fast_fast/quick_outline`（2 秒自动返回）与 `agy-fast_fast/batch_search`（1 秒自动返回），确认通配符规则生效且不再弹窗。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/12/02/21-30-55/对话.md` (+67 / -0)
+
+- **Git 提交**：待提交
+
+---
