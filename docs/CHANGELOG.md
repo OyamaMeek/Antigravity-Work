@@ -266,6 +266,6 @@
   - `docs/CHANGELOG.md` (+19 / -0)
   - `context/2026/12/09/00-01-50/对话.md` (+53 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`12c8063 docs: record 261208 video renaming and archive conversation`
 
 ---
