@@ -227,6 +227,6 @@
   - `docs/CHANGELOG.md` (+17 / -0)
   - `context/2026/12/08/16-01-10/对话.md` (+9 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`c14ac1a docs: record knowledge cutoff Q&A and archive conversation`
 
 ---
