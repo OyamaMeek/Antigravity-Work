@@ -247,6 +247,6 @@
   - `docs/CHANGELOG.md` (+20 / -0)
   - `context/2026/12/08/23-40-30/对话.md` (+30 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`993fc29 docs: record 261208 media organization and archive conversation`
 
 ---
