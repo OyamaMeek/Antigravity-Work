@@ -305,6 +305,6 @@
   - `docs/CHANGELOG.md` (+19 / -0)
   - `context/2026/12/09/16-59-40/对话.md` (+72 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`bdbf954 docs: record 15-episode detailed prompts and archive conversation`
 
 ---
