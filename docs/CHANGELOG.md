@@ -366,6 +366,6 @@
   - `docs/CHANGELOG.md` (+21 / -0)
   - `context/2026/12/10/00-05-06/对话.md` (+148 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`4fd0e4f docs: record portable plan export and archive conversation`
 
 ---
