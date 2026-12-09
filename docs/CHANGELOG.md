@@ -326,3 +326,25 @@
 - **Git 提交**：`d3d745f docs: record original video generation feasibility Q&A and archive conversation`
 
 ---
+
+## [2026-12-09 23:51] 编写原创千禧年规则怪谈自动生成与渲染执行计划
+
+- **需求/问题描述**：
+  > 写一个plan我换新对话执行
+
+- **实际实现的功能与改动**：
+  - 初始化项目持久计划文档：按 `AGENTS.md` 协作规范创建 `memory/plan.md`、`memory/progress.md`、`memory/verify.md` 与 `memory/agents.md`，供新对话直接读取接力执行。
+  - 确定原创题材与技术架构：设定原创 2008 桌面规则怪谈剧集《2008 · 02:47 停播表》（湘南省临江县白坪镇老机械厂广播站，统一数字母题 `02:47` / `47`，三源交叉印证与凌晨污染规则），规划“统一 JSON 时间轴 + 确定性虚拟时钟 `window.__seekTo(t)` XP 桌面模拟器 + Chrome CDP 30fps 管道直传 `ffmpeg` + Python 离线高动态声景合成”的端到端渲染架构，拆分为 5 个可独立验证的纵向功能切片。
+  - 完整性核验：校验 `memory/` 下 4 份文档格式规范、无 ASCII Art 且内容互相引用一致；本次仅编写书面执行计划，尚未开始执行切片开发与视频渲染。
+
+- **涉及文件**：
+  - `memory/plan.md` (+127 / -0)
+  - `memory/progress.md` (+29 / -0)
+  - `memory/verify.md` (+30 / -0)
+  - `memory/agents.md` (+19 / -0)
+  - `docs/CHANGELOG.md` (+22 / -0)
+  - `context/2026/12/09/23-51-02/对话.md` (+122 / -0)
+
+- **Git 提交**：待提交
+
+---
