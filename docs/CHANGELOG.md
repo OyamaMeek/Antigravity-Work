@@ -392,6 +392,6 @@
   - `docs/CHANGELOG.md` (+26 / -0)
   - `context/2026/12/10/09-55-23/对话.md` (+186 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`e20a7b4 docs: replace plan with original 2007 second-hand PC script and archive conversation`
 
 ---
