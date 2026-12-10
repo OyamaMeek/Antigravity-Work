@@ -409,6 +409,6 @@
   - `docs/CHANGELOG.md` (+17 / -0)
   - `context/2026/12/10/10-09-31/对话.md` (+204 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`ee25041 docs: record sequel extensibility Q&A and archive conversation`
 
 ---
