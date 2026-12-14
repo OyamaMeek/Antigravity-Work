@@ -447,6 +447,6 @@
   - `docs/CHANGELOG.md` (+19 / -0)
   - `context/2026/12/14/16-00-21/对话.md` (+35 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`b0b7cea docs: record moving 261214 prompts to README and archive conversation`
 
 ---
