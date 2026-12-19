@@ -465,6 +465,6 @@
   - `docs/CHANGELOG.md` (+18 / -0)
   - `context/2026/12/19/20-38-31/对话.md` (+34 / -0)
 
-- **Git 提交**：待提交
+- **Git 提交**：`e619dd4 docs: record Shadowsocks subscription conversion and archive conversation`
 
 ---
