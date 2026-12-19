@@ -450,3 +450,21 @@
 - **Git 提交**：`b0b7cea docs: record moving 261214 prompts to README and archive conversation`
 
 ---
+
+## [2026-12-19 20:38] 将 Surge Shadowsocks 节点配置转换为 ss 订阅格式
+
+- **需求/问题描述**：
+  > 将 Surge `[Proxy]` 配置 `JP-东京软银 = ss, <已脱敏IP>, <已脱敏端口>, encrypt-method=2022-blake3-aes-256-gcm, password=<已脱敏密钥>, udp-relay=true, underlying-proxy=你的日本节点或策略组名` 改成 `ss` 订阅格式。
+
+- **实际实现的功能与改动**：
+  - 格式转换：生成通用 SIP002 节点链接（Base64 编码 userinfo）、Shadowsocks 2022 官方 SIP002 节点链接（明文加密方式与 URL 编码密码）以及 Base64 订阅正文（将通用 SIP002 链接整体 Base64 编码）三种格式。
+  - 参数兼容说明：说明 `udp-relay=true` 与 Surge 专有前置代理参数 `underlying-proxy` 无法通过标准 `ss://` 订阅链接表达，需在目标客户端单独开启 UDP 转发或配置链式代理（`underlying-proxy`、`dialer-proxy`、`detour` 或 Shadowrocket 代理链），并提示客户端需支持 `2022-blake3-aes-256-gcm`。
+  - 验证与脱敏：已通过 Python 编解码往返校验确认生成的三种格式解码结果与原始参数一致；遵守不提交密钥规则，在对话归档与变更日志中对节点 IP、端口、密钥及其编码串执行脱敏处理。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/12/19/20-38-31/对话.md` (+34 / -0)
+
+- **Git 提交**：待提交
+
+---
