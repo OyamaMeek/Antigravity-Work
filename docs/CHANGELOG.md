@@ -489,3 +489,21 @@
 - **Git 提交**：`aeaedb1 docs: record 261224 chat log analysis report and archive conversation`
 
 ---
+
+## [2026-12-31 15:10] 规划 GitHub 个人主页美化思路
+
+- **需求/问题描述**：
+  > 参考https://github.com/abhisheknaiidu/awesome-github-profile-readme 帮我思考一下我的GitHub首页怎么美化
+
+- **实际实现的功能与改动**：
+  - 资料与现状核查：完整读取参考仓库 `abhisheknaiidu/awesome-github-profile-readme` 的 `README.md`（16 类风格与工具清单），抽样检查代表性 Profile README 源码，并通过 GitHub 公开接口与页面核查 `OyamaMeek` 当前公开状态（尚未创建 `OyamaMeek/OyamaMeek`、侧边栏为空、60 个公开仓库含 53 个原创与 7 个 Fork、原创仓库中 50 个缺少描述且全部缺少 `Topics`、首页展示含 3 个 Fork）。
+  - 美化方案梳理：提出侧边栏名片、仓库可见性与置顶整理、3 套不同定位的 `OyamaMeek/OyamaMeek` README 设计方向（清爽作品集 + 自动更新、终端代码极客风、像素桌宠/插画个性风），以及 Actions 静态 SVG 选型、深浅色主题适配、语言统计偏差与篇幅控制建议。
+  - 验证范围说明：本次为规划与思路讨论，未修改用户 GitHub 账号设置或创建远端仓库。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/12/31/15-10-19/对话.md` (+57 / -0)
+
+- **Git 提交**：待提交
+
+---
