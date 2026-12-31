@@ -507,3 +507,21 @@
 - **Git 提交**：`943c2a0 docs: record GitHub profile redesign ideas and archive conversation`
 
 ---
+
+## [2026-12-31 15:16] 细化 GitHub 个人主页方向 A 设计方案
+
+- **需求/问题描述**：
+  > 我选方向A（确认中英双语、6 个精选原创项目、GitHub Actions 自动同步最近更新与贪吃蛇贡献图、深浅色自适应极简 SVG 横幅及公开联系方式）
+
+- **实际实现的功能与改动**：
+  - 核查选定项目与组件源码：拉取 `Ragdoll`、`HappaTools`、`Things3-push`、`dsh-Subcon`、`cc-subcon`、`NodesSubManage` 的 README 与 GitHub 元数据（确认除 `Things3-push` 外均缺 `Description` 且全部缺 `Topics`），并核查 `dahan8473/snake-and-commits` 的 `generate.py` 主题配色，确认其 4 套内置配色均为暗色网格。
+  - 输出方向 A 完整设计方案：拟定侧边栏双语 `Bio`、5 模块主页结构（深浅色 SVG 横幅、双语定位、`macOS & Workflow` 与 `AI Agents & Network` 3+3 对称作品表、带杂项仓库过滤的 `Recent Updates` 自动同步脚本、贪吃蛇贡献图深浅色两种处理方案、8 枚核心工具图标与联系徽章）以及 6 个置顶仓库的 `Description`/`Topics` 建议清单。
+  - 验证范围说明：本阶段按先规划后执行原则等待用户确认邮箱公开范围、贪吃蛇方案与同步范围，尚未在本地生成主页仓库代码或修改远端 GitHub 设置。
+
+- **涉及文件**：
+  - `docs/CHANGELOG.md` (+18 / -0)
+  - `context/2026/12/31/15-16-19/对话.md` (+145 / -0)
+
+- **Git 提交**：待提交
+
+---
