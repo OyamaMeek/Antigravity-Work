@@ -525,3 +525,27 @@
 - **Git 提交**：`e8bdff2 docs: record Direction A GitHub profile plan and archive conversation`
 
 ---
+
+## [2026-12-31 15:23] 生成 OyamaMeek GitHub 个人主页方向 A 完整文件包
+
+- **需求/问题描述**：
+  > 确认（按方向 A 方案生成可直接推送到 `OyamaMeek/OyamaMeek` 的完整个人主页文件包并完成验证）
+
+- **实际实现的功能与改动**：
+  - 生成完整主页仓库文件（本地 `OyamaMeek/` 目录）：包含中英双语 `README.md`（已预填实时更新记录）、参考 `Ragdoll` 配色定制的深浅色自适应极简横幅 `assets/banner-light.svg` 与 `assets/banner-dark.svg`、零第三方依赖的更新脚本 `scripts/update_readme.py`（含过滤无关仓库、Release 标签获取及避免英文单词中间截断逻辑）、4 项单元测试 `tests/test_update_readme.py`，以及定时刷新与贪吃蛇贡献图工作流 `.github/workflows/update-readme.yml`、`.github/workflows/snake.yml`。
+  - 测试与校验结果：修复 Python 3.9 类型联合注解兼容问题（加入 `from __future__ import annotations`）；运行 `python3 -m unittest discover -s tests -v` 全部 4 项通过；针对 `OyamaMeek` 真实 GitHub API 实际运行更新脚本并确认连续运行 SHA-256 幂等一致（后续连续匿名调用触发 60 次/小时未认证限流，Actions 环境下使用 `GITHUB_TOKEN` 不受影响）；两张 SVG 通过 XML 解析校验（`1200×240`），两份工作流通过 Ruby YAML 校验且参数与 `dahan8473/snake-and-commits@v1` 的 `action.yml` 一致。本次未执行浏览器截图视觉验证，也未操作用户远端 GitHub 账号。
+
+- **涉及文件**：
+  - `OyamaMeek/README.md` (+65 / -0，仅保留在本地，不纳入远端仓库)
+  - `OyamaMeek/assets/banner-light.svg` (+52 / -0，仅保留在本地，不纳入远端仓库)
+  - `OyamaMeek/assets/banner-dark.svg` (+52 / -0，仅保留在本地，不纳入远端仓库)
+  - `OyamaMeek/scripts/update_readme.py` (+202 / -0，仅保留在本地，不纳入远端仓库)
+  - `OyamaMeek/tests/test_update_readme.py` (+129 / -0，仅保留在本地，不纳入远端仓库)
+  - `OyamaMeek/.github/workflows/update-readme.yml` (+39 / -0，仅保留在本地，不纳入远端仓库)
+  - `OyamaMeek/.github/workflows/snake.yml` (+30 / -0，仅保留在本地，不纳入远端仓库)
+  - `docs/CHANGELOG.md` (+24 / -0)
+  - `context/2026/12/31/15-23-03/对话.md` (+186 / -0)
+
+- **Git 提交**：待提交
+
+---
